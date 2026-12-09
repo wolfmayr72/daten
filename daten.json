@@ -1,0 +1,204 @@
+{
+  "verein": "FC Barcelona",
+  "saison": "2026/27",
+  "trainerteam": {
+    "cheftrainer": {
+      "name": "Hansi Flick",
+      "nationalitaet": "Deutschland"
+    },
+    "co_trainer": [
+      {
+        "name": "Marcus Sorg",
+        "nationalitaet": "Deutschland"
+      },
+      {
+        "name": "Toni Tapalović",
+        "nationalitaet": "Kroatien"
+      },
+      {
+        "name": "Heiko Westermann",
+        "nationalitaet": "Deutschland"
+      },
+      {
+        "name": "Arnau Blanco",
+        "nationalitaet": "Spanien"
+      }
+    ],
+    "torwarttrainer": {
+      "name": "José De la Fuente",
+      "nationalitaet": "Spanien"
+    }
+  },
+  "kader": {
+    "torwart": [
+      {
+        "rueckennummer": 1,
+        "name": "Joan García",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2001-05-04"
+      },
+      {
+        "rueckennummer": 13,
+        "name": "Wojciech Szczęsny",
+        "nationalitaet": "Polen",
+        "geburtsdatum": "1990-04-18"
+      },
+      {
+        "rueckennummer": 25,
+        "name": "Dominik Livaković",
+        "nationalitaet": "Kroatien",
+        "geburtsdatum": "1995-01-09"
+      }
+    ],
+    "abwehr": [
+      {
+        "rueckennummer": 2,
+        "name": "João Cancelo",
+        "nationalitaet": "Portugal",
+        "geburtsdatum": "1994-05-27"
+      },
+      {
+        "rueckennummer": 3,
+        "name": "Alejandro Balde",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2003-10-18"
+      },
+      {
+        "rueckennummer": 5,
+        "name": "Pau Cubarsí",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2007-01-22"
+      },
+      {
+        "rueckennummer": 12,
+        "name": "Xavi Espart",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2007-05-21"
+      },
+      {
+        "rueckennummer": 15,
+        "name": "Andreas Christensen",
+        "nationalitaet": "Dänemark",
+        "geburtsdatum": "1996-04-10"
+      },
+      {
+        "rueckennummer": 18,
+        "name": "Gerard Martín",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2002-02-26"
+      },
+      {
+        "rueckennummer": 23,
+        "name": "Jules Koundé",
+        "nationalitaet": "Frankreich",
+        "geburtsdatum": "1998-11-12"
+      },
+      {
+        "rueckennummer": 24,
+        "name": "Eric García",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2001-01-09"
+      }
+    ],
+    "mittelfeld": [
+      {
+        "rueckennummer": 4,
+        "name": "Brian Fariñas",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2006-02-09"
+      },
+      {
+        "rueckennummer": 6,
+        "name": "Gavi",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2004-08-05"
+      },
+      {
+        "rueckennummer": 7,
+        "name": "Fermín López",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2003-05-11"
+      },
+      {
+        "rueckennummer": 8,
+        "name": "Pedri",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2002-11-25"
+      },
+      {
+        "rueckennummer": 16,
+        "name": "Rodri",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "1996-06-22"
+      },
+      {
+        "rueckennummer": 20,
+        "name": "Dani Olmo",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "1998-05-07"
+      },
+      {
+        "rueckennummer": 21,
+        "name": "Frenkie de Jong",
+        "nationalitaet": "Niederlande",
+        "geburtsdatum": "1997-05-12"
+      },
+      {
+        "rueckennummer": 22,
+        "name": "Marc Bernal",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2007-05-26"
+      }
+    ],
+    "sturm": [
+      {
+        "rueckennummer": 9,
+        "name": "Gabriel Jesus",
+        "nationalitaet": "Brasilien",
+        "geburtsdatum": "1997-04-03"
+      },
+      {
+        "rueckennummer": 10,
+        "name": "Lamine Yamal",
+        "nationalitaet": "Spanien",
+        "geburtsdatum": "2007-07-13"
+      },
+      {
+        "rueckennummer": 11,
+        "name": "Raphinha",
+        "nationalitaet": "Brasilien",
+        "geburtsdatum": "1996-12-14"
+      },
+      {
+        "rueckennummer": 14,
+        "name": "Karim Adeyemi",
+        "nationalitaet": "Deutschland",
+        "geburtsdatum": "2002-01-18"
+      },
+      {
+        "rueckennummer": 17,
+        "name": "Anthony Gordon",
+        "nationalitaet": "England",
+        "geburtsdatum": "2001-02-24"
+      },
+      {
+        "rueckennummer": 19,
+        "name": "Roony Bardghji",
+        "nationalitaet": "Schweden",
+        "geburtsdatum": "2005-11-15"
+      },
+      {
+        "rueckennummer": 27,
+        "name": "Jesse Bisiwu",
+        "nationalitaet": "Belgien",
+        "geburtsdatum": "2008-01-22"
+      },
+      {
+        "rueckennummer": 29,
+        "name": "Hamza Abdelkarim",
+        "nationalitaet": "Ägypten",
+        "geburtsdatum": "2008-01-01"
+      }
+    ]
+  }
+}
